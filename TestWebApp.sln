@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestWebApp", "TestWebApp.csproj", "{7D2BE710-FC6B-4A19-A80A-2DF6CE6FA620}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentService", "..\PaymentService\PaymentService.csproj", "{0B81E368-5BA2-403B-9344-603D319E0B6F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D2BE710-FC6B-4A19-A80A-2DF6CE6FA620}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D2BE710-FC6B-4A19-A80A-2DF6CE6FA620}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D2BE710-FC6B-4A19-A80A-2DF6CE6FA620}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D2BE710-FC6B-4A19-A80A-2DF6CE6FA620}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B81E368-5BA2-403B-9344-603D319E0B6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B81E368-5BA2-403B-9344-603D319E0B6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B81E368-5BA2-403B-9344-603D319E0B6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B81E368-5BA2-403B-9344-603D319E0B6F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {976CB585-5D95-4EFB-AA06-C913865D89BB}
+	EndGlobalSection
+EndGlobal
